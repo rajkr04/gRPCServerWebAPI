@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcServerDemoAPP.Protos";
+import "google/protobuf/empty.proto";
+package emp;
+
+service EmployeeService {
+  rpc GetEmployee (EmployeeRequest) returns (EmployeeReply);
+  rpc GetEmployeeList (google.protobuf.Empty) returns (EmployeeList);
+}
+
+message EmployeeRequest {
+  string name = 1;
+}
+
+message EmployeeReply {
+  string message = 1;
+}
+
+message EmployeeModel {
+    string Name = 1;
+    string PhoneNo = 2;
+    string Address = 3;
+}
+
+message EmployeeList {
+    repeated EmployeeModel employees = 1;
+}

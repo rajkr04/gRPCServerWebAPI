@@ -1,0 +1,82 @@
+[
+  {
+    "ContainingType": "GrpcServerDemoAPP.API.Controllers.EmpController",
+    "Method": "GetEmp",
+    "RelativePath": "api/Emp/GetEmp",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "GrpcServerDemoAPP.Protos.EmployeeReply",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GrpcServerDemoAPP.API.Controllers.EmpController",
+    "Method": "GetEmpList",
+    "RelativePath": "api/Emp/GetEmpList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "GrpcServerDemoAPP.Protos.EmployeeList",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GrpcServerDemoAPP.API.Controllers.WeatherForecastController",
+    "Method": "GetGreet",
+    "RelativePath": "api/WeatherForecast/GetGreet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "GrpcServerDemoAPP.HelloReply",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "GrpcServerDemoAPP.API.Controllers.WeatherForecastController",
+    "Method": "GetWeather",
+    "RelativePath": "api/WeatherForecast/GetWeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GrpcServerDemoAPP.API.WeatherForecast, GrpcServerDemoAPP.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

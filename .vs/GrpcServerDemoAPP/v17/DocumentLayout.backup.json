@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\GrpcServerDemoAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp.api\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|solutionrelative:grpcserverdemoapp.api\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp.api\\protos\\emp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|solutionrelative:grpcserverdemoapp.api\\protos\\emp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp\\protos\\emp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|solutionrelative:grpcserverdemoapp\\protos\\emp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp\\services\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|solutionrelative:grpcserverdemoapp\\services\\empservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E98FAF97-7528-473A-A468-D5832FDAB8BE}|GrpcServerDemoAPP.Data\\GrpcServerDemoAPP.Data.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp.data\\emprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E98FAF97-7528-473A-A468-D5832FDAB8BE}|GrpcServerDemoAPP.Data\\GrpcServerDemoAPP.Data.csproj|solutionrelative:grpcserverdemoapp.data\\emprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E98FAF97-7528-473A-A468-D5832FDAB8BE}|GrpcServerDemoAPP.Data\\GrpcServerDemoAPP.Data.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp.data\\models\\tblempinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E98FAF97-7528-473A-A468-D5832FDAB8BE}|GrpcServerDemoAPP.Data\\GrpcServerDemoAPP.Data.csproj|solutionrelative:grpcserverdemoapp.data\\models\\tblempinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9B72F9-9721-4712-8A5A-039CA4865182}|GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj|solutionrelative:grpcserverdemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|solutionrelative:grpcserverdemoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|solutionrelative:grpcserverdemoapp\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|d:\\project\\grpcserverdemoapp\\grpcserverdemoapp\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B008E832-FDBD-4F07-AC05-E8E936A8DC96}|GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj|solutionrelative:grpcserverdemoapp\\protos\\greet.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tblEmpInfo.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.Data\\Models\\tblEmpInfo.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP.Data\\Models\\tblEmpInfo.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.Data\\Models\\tblEmpInfo.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP.Data\\Models\\tblEmpInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:22:35.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP\\Program.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Program.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T07:02:21.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpRepository.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.Data\\EmpRepository.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP.Data\\EmpRepository.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.Data\\EmpRepository.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP.Data\\EmpRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T06:52:38.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "emp.proto",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Protos\\emp.proto",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP.API\\Protos\\emp.proto",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Protos\\emp.proto",
+              "RelativeToolTip": "GrpcServerDemoAPP.API\\Protos\\emp.proto",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-05-24T06:16:33.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP.API\\Program.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Program.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T06:16:04.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpService.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Services\\EmpService.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP\\Services\\EmpService.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Services\\EmpService.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP\\Services\\EmpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T06:03:04.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "emp.proto",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Protos\\emp.proto",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP\\Protos\\emp.proto",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Protos\\emp.proto",
+              "RelativeToolTip": "GrpcServerDemoAPP\\Protos\\emp.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-05-24T06:00:55.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpController.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Controllers\\EmpController.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP.API\\Controllers\\EmpController.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP.API\\Controllers\\EmpController.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP.API\\Controllers\\EmpController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T05:37:28.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GreeterService.cs",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Services\\GreeterService.cs",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP\\Services\\GreeterService.cs",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Services\\GreeterService.cs",
+              "RelativeToolTip": "GrpcServerDemoAPP\\Services\\GreeterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T04:51:25.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "greet.proto",
+              "DocumentMoniker": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Protos\\greet.proto",
+              "RelativeDocumentMoniker": "GrpcServerDemoAPP\\Protos\\greet.proto",
+              "ToolTip": "D:\\Project\\GrpcServerDemoAPP\\GrpcServerDemoAPP\\Protos\\greet.proto",
+              "RelativeToolTip": "GrpcServerDemoAPP\\Protos\\greet.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-05-24T04:51:18.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "GrpcServerDemoAPP\\GrpcServerDemoAPP.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "GrpcServerDemoAPP.API\\GrpcServerDemoAPP.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
